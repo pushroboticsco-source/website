@@ -32,6 +32,6 @@ python3 -m http.server 8000
 
 ## Editing
 
-- Contact email: `mailto:pushrobotics@gmail.com` in `index.html` (hero "Get in touch" and the Contact section).
+- Contact email: `mailto:pushroboticsco@gmail.com` in `index.html` (hero "Get in touch" and the Contact section).
 - No phone number is listed yet; add one to the Contact section when available.
 - Fonts: Space Grotesk (headings) and Inter (body) from Google Fonts, with system sans-serif fallbacks.
